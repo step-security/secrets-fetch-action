@@ -128,7 +128,3 @@ All secret values are masked with the exception of the Doppler meta variables:
 - `DOPPLER_CONFIG`
 
 and any secrets assigned the `unmasked` [secret visibility](https://docs.doppler.com/docs/secret-visibility).
-
-# Development and Testing
-
-Export the `NODE_ENV` and `DOPPLER_TOKEN` environment variables, then run `pnpm test`.

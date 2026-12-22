@@ -36,8 +36,4 @@ inputs:
     required: false
 runs:
   using: 'node24'
-<<<<<<< ff83ff9facd4d644931f7695693bab3280e597c0
-  main: 'dist/index.js'
-=======
   main: 'bin/index.js'
->>>>>>> 7001569fb260de800aea07a866ca37e79ddc2b30

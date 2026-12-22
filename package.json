@@ -1,49 +1,32 @@
 {
     "name": "doppler-secrets-fetch-github-action",
-<<<<<<< ff83ff9facd4d644931f7695693bab3280e597c0
-    "version": "2.0.0",
-=======
-    "version": "1.3.0",
+    "version": "2.0.1",
     "private": true,
->>>>>>> 7001569fb260de800aea07a866ca37e79ddc2b30
     "description": "GitHub Action to fetch secrets from Doppler's API",
     "author": "step-security",
     "license": "Apache-2.0",
     "bugs": {
         "url": "https://github.com/step-security/secrets-fetch-action/issues"
     },
-    "main": "bin/index.js",
+    "main": "dist/index.js",
     "repository": {
         "type": "git",
         "url": "git+https://github.com/step-security/secrets-fetch-action.git"
     },
     "type": "module",
     "scripts": {
-<<<<<<< ff83ff9facd4d644931f7695693bab3280e597c0
-        "build": "ncc build index.js -o dist --license licenses.txt",
-        "test": "node --test doppler.test.js",
-        "test:watch": "node --test --watch doppler.test.js"
-=======
         "build": "rolldown --config rolldown.config.ts",
         "test": "node --test src/doppler.test.js",
         "test:watch": "node --test --watch src/doppler.test.js"
->>>>>>> 7001569fb260de800aea07a866ca37e79ddc2b30
     },
     "keywords": [],
     "homepage": "https://github.com/step-security/secrets-fetch-action#readme",
     "dependencies": {
-<<<<<<< ff83ff9facd4d644931f7695693bab3280e597c0
-        "@actions/core": "^2.0.3",
-        "axios": "^1.18.1"
-    },
-    "devDependencies": {
-        "@vercel/ncc": "^0.38.4"
-=======
-        "@actions/core": "^3.0.1"
+        "@actions/core": "^3.0.1",
+        "axios": "^1.22.0"
     },
     "packageManager": "pnpm@11.22.0",
     "devDependencies": {
         "rolldown": "^1.2.5"
->>>>>>> 7001569fb260de800aea07a866ca37e79ddc2b30
     }
 }
