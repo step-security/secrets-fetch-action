@@ -8,7 +8,7 @@ inputs:
     description: >- 
       Auth method to use.
       - "token" (default): Authenticate with a static API token (`doppler-token`)
-      - "oidc": Authenticate via OIDC. Note that this requires the `id-token: write` permission on the Github job or workflow. See https://docs.doppler.com/docs/service-account-identities
+      - "oidc": Authenticate via OIDC. Note that this requires the `id-token: write` permission on the GitHub job or workflow. See https://docs.doppler.com/docs/service-account-identities
     default: "token"
   doppler-token:
     description: >-
@@ -36,4 +36,8 @@ inputs:
     required: false
 runs:
   using: 'node24'
+<<<<<<< ff83ff9facd4d644931f7695693bab3280e597c0
   main: 'dist/index.js'
+=======
+  main: 'bin/index.js'
+>>>>>>> 7001569fb260de800aea07a866ca37e79ddc2b30
