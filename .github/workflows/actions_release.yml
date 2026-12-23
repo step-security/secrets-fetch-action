@@ -10,6 +10,10 @@ on:
         description: "Specify Node.js version (e.g., '18', '20', 'lts/*')"
         required: false
         default: "24"
+      script:
+        description: "Command to build/bundle the action"
+        required: false
+        default: "pnpm run build"
 
 permissions:
   contents: read
@@ -25,3 +29,4 @@ jobs:
     with:
       tag: "${{ github.event.inputs.tag }}"
       node_version: ${{ inputs.node_version || '24' }}
+      script: ${{ inputs.script || 'pnpm run build' }}

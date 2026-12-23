@@ -5,12 +5,12 @@
   "action_type": "node",
   "upstream": {
     "repository": "DopplerHQ/secrets-fetch-action",
-    "synced_tag": "v2.0.0",
-    "synced_commit": "451892f16195f9ac360e1a5bcbf0b5fd0e957534",
+    "synced_tag": "v2.0.1",
+    "synced_commit": "b2b4eeeab4991d60546bcba16f46a189eda9e764",
     "archived": false
   },
   "build": {
-    "package_manager": "npm@11.19.1",
+    "package_manager": "pnpm@11.22.0",
     "node_version": "24",
     "script": "build"
   }
