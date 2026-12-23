@@ -27,6 +27,6 @@
     },
     "packageManager": "pnpm@11.22.0",
     "devDependencies": {
-        "rolldown": "^1.2.5"
+        "rolldown": "^1.5.1"
     }
 }
